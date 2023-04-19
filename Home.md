@@ -1,6 +1,6 @@
-## ODYSSEUS (Optimized Deep-learning for Shielding Systems and Energy Usage Simulation)
+# ODYSSEUS
 
-Welcome to the ODYSSEUS wiki! We are working on project ODYSSEUS, an ANN model that can predict the outputs produced by highly trusted and accurate MC Simulation, PENELOPE. Our motivation is to decrease time needed for protective material design by eliminating the need for PENELOPE. 
+Welcome to the ODYSSEUS wiki! We are working on project ODYSSEUS (Optimized Deep-learning for Shielding Systems and Energy Usage Simulation), an ANN model that can predict the outputs produced by highly trusted and accurate MC Simulation, PENELOPE. Our motivation is to decrease time needed for protective material design by eliminating the need for PENELOPE. 
 
 ## Who We Are
 We are senior Computer Engineering students at Bogazici University, who are working on a graduation project with Prof. H. Birkan Yilmaz.
